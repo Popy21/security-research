@@ -3,7 +3,7 @@
 Vulnerability research write-ups. Every entry here corresponds to a fixed, publicly
 tracked issue — no theoretical findings.
 
-**Adel Bouachraoui** — [hydra.land](https://hydra.land) · [LinkedIn](https://linkedin.com/in/adel-bouachraoui) · [YesWeHack](https://yeswehack.com/hunters/BaguettePwnM)
+**Adel Bouachraoui** — [hydrasecurity.fr](https://hydrascurity.fr) · [LinkedIn](https://linkedin.com/in/adel-bouachraoui) · [YesWeHack](https://yeswehack.com/hunters/BaguettePwnM)
 
 ---
 
