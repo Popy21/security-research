@@ -3,7 +3,7 @@
 Vulnerability research write-ups. Every entry here corresponds to a fixed, publicly
 tracked issue — no theoretical findings.
 
-**Adel Bouachraoui** — [hydrasecurity.fr](https://hydrascurity.fr) · [LinkedIn](https://linkedin.com/in/adel-bouachraoui) · [YesWeHack](https://yeswehack.com/hunters/BaguettePwnM)
+**Adel Bouachraoui** — [hydrasecurity.fr/v10/](https://hydrasecurity.fr/v10/) · [LinkedIn](https://www.linkedin.com/in/adel-bouachraoui-8407a4234/) · [YesWeHack](https://yeswehack.com/hunters/BaguettePwnM)
 
 ---
 
@@ -15,9 +15,8 @@ tracked issue — no theoretical findings.
 
 ## Pending disclosure
 
-Write-ups covering my Google VRP reports — memory safety in protobuf/upb, and CI/CD
-supply-chain and agent-trust issues in Google tooling — are held until disclosure is
-cleared through the program. Nine reports submitted since April 2026, two awarded.
+Further write-ups are held until the corresponding issue is fixed and disclosure is
+cleared through the relevant program.
 
 ---
 
@@ -25,7 +24,7 @@ cleared through the program. Nine reports submitted since April 2026, two awarde
 
 - **CVE-2026-28962** — Apple WebKit. Malicious web content leading to sensitive-information
   disclosure. Fixed in Safari 26.5, macOS, iOS/iPadOS and visionOS.
-  ([Apple advisory](https://support.apple.com/en-us/122716))
+  ([Apple advisory](https://support.apple.com/en-us/127121))
 
 ## Approach
 
