@@ -11,6 +11,7 @@ tracked issue — no theoretical findings.
 
 | Write-up | Target | Class | ID |
 |---|---|---|---|
+| [The retry that put the token back](./powershell-CVE-2026-121669.md) | Microsoft PowerShell | Insufficiently protected credentials (CWE-522) | CVE-2026-121669 |
 | [When a security patch guards the wrong branch](./libsoup-CVE-2026-12478.md) | GNOME libsoup | Out-of-bounds read (CWE-125) | CVE-2026-12478 |
 
 ## Pending disclosure
