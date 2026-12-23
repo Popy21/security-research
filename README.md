@@ -3,7 +3,7 @@
 Vulnerability research write-ups. Every entry here corresponds to a fixed, publicly
 tracked issue — no theoretical findings.
 
-**Adel Bouachraoui** — [hydrasecurity.fr/v10/](https://hydrasecurity.fr/v10/) · [LinkedIn](https://www.linkedin.com/in/adel-bouachraoui-8407a4234/) · [YesWeHack](https://yeswehack.com/hunters/BaguettePwnM)
+**Adel Bouachraoui** — [hydrasecurity.fr](https://hydrasecurity.fr/) · [LinkedIn](https://www.linkedin.com/in/adel-bouachraoui-8407a4234/) · [YesWeHack](https://yeswehack.com/hunters/BaguettePwnM)
 
 ---
 
@@ -25,7 +25,7 @@ cleared through the relevant program.
 
 - **CVE-2026-28962** — Apple WebKit. Malicious web content leading to sensitive-information
   disclosure. Fixed in Safari 26.5, macOS, iOS/iPadOS and visionOS.
-  ([Apple advisory](https://support.apple.com/en-us/127121))
+  ([Apple advisory](https://support.apple.com/en-us/127121) · [our page](https://hydrasecurity.fr/cve/CVE-2026-28962))
 
 ## Approach
 
