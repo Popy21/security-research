@@ -1,0 +1,5 @@
+title: Security Research by Adel Bouachraoui
+description: Vulnerability research write-ups on Microsoft PowerShell, GNOME libsoup and Apple WebKit, by the founder of Hydra Security.
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-sitemap
